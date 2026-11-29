@@ -1,12 +1,22 @@
-Sat Nov 28 11:09:45 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:09:50 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:09:55 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:10:00 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:10:05 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:10:10 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:10:16 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:10:21 PM PST 2026 : start main with timestamp: Sat Nov 28 11:10:21 PM PST 2026
-Sat Nov 28 11:10:22 PM PST 2026 : start get_my_ips
-Sat Nov 28 11:10:22 PM PST 2026 : IP found:
-Sat Nov 28 11:10:22 PM PST 2026 : - wlan0 : 172.20.10.2 [SSH](ssh://enguyen19@172.20.10.2) [SFTP](sftp://enguyen19@172.20.10.2) - Signal strength: 100%
-Sat Nov 28 11:10:22 PM PST 2026 : committing to git repo
+Sat Nov 28 11:26:10 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:15 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:20 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:25 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:30 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:36 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:41 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:46 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:51 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:26:56 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:01 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:06 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:11 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:16 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:21 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:26 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:31 PM PST 2026 : waiting for time sync 5s
+Sat Nov 28 11:27:36 PM PST 2026 : start main with timestamp: Sat Nov 28 11:27:36 PM PST 2026
+Sat Nov 28 11:27:37 PM PST 2026 : start get_my_ips
+Sat Nov 28 11:27:37 PM PST 2026 : IP found:
+Sat Nov 28 11:27:37 PM PST 2026 : - wlan0 : 10.176.49.216 [SSH](ssh://enguyen19@10.176.49.216) [SFTP](sftp://enguyen19@10.176.49.216) - Signal strength: 84%
+Sat Nov 28 11:27:37 PM PST 2026 : committing to git repo
