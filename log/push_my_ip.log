@@ -1,10 +1,11 @@
-Sat Nov 28 11:28:15 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:28:20 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:28:25 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:28:30 PM PST 2026 : waiting for time sync 5s
-Sat Nov 28 11:28:35 PM PST 2026 : waiting for time sync 5s
-Sun Nov 29 11:34:03 AM PST 2026 : start main with timestamp: Sun Nov 29 11:34:03 AM PST 2026
-Sun Nov 29 11:34:05 AM PST 2026 : start get_my_ips
-Sun Nov 29 11:34:05 AM PST 2026 : IP found:
-Sun Nov 29 11:34:05 AM PST 2026 : - wlan0 : 172.20.10.2 [SSH](ssh://enguyen19@172.20.10.2) [SFTP](sftp://enguyen19@172.20.10.2) - Signal strength: 100%
-Sun Nov 29 11:34:05 AM PST 2026 : committing to git repo
+Sun Nov 29 11:44:04 AM PST 2026 : waiting for time sync 5s
+Sun Nov 29 11:44:09 AM PST 2026 : waiting for time sync 5s
+Sun Nov 29 11:44:14 AM PST 2026 : waiting for time sync 5s
+Sun Nov 29 11:44:19 AM PST 2026 : waiting for time sync 5s
+Sun Nov 29 11:44:24 AM PST 2026 : waiting for time sync 5s
+Sun Nov 29 11:44:29 AM PST 2026 : waiting for time sync 5s
+Sun Nov 29 09:04:09 PM PST 2026 : start main with timestamp: Sun Nov 29 09:04:09 PM PST 2026
+Sun Nov 29 09:04:12 PM PST 2026 : start get_my_ips
+Sun Nov 29 09:04:12 PM PST 2026 : IP found:
+Sun Nov 29 09:04:12 PM PST 2026 : - wlan0 : 172.20.10.2 [SSH](ssh://enguyen19@172.20.10.2) [SFTP](sftp://enguyen19@172.20.10.2) - Signal strength: 100%
+Sun Nov 29 09:04:12 PM PST 2026 : committing to git repo
